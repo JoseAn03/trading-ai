@@ -1,0 +1,76 @@
+{
+  "generated_at": "2026-12-06T01:01:30.010731Z",
+  "horizon": "24h",
+  "signals": [
+    {
+      "asset": "BTC",
+      "horizon": "24h",
+      "timestamp": "2026-12-06T01:01:30.010731Z",
+      "data_timestamp": "2026-12-05T23:59:59.999000Z",
+      "signal": "NO_TRADE",
+      "probability_up": 0.24413864062974105,
+      "probability_down": 0.755861359370259,
+      "probability_net_positive": 0.216,
+      "expected_return_net": -0.022194,
+      "confidence": "low",
+      "rank_score": 0.0,
+      "rank_position": 1,
+      "reasons": [
+        "Datos no válidos o desactualizados"
+      ],
+      "invalidators": [
+        "1 outlier(s) detectado(s)"
+      ],
+      "costs": {
+        "estimated_slippage_bps": 4.0,
+        "commission_bps": 6.0,
+        "funding_impact": 0.0002
+      },
+      "risk": {
+        "suggested_size_pct": 0.0,
+        "max_drawdown_estimate": 0.0781,
+        "correlation_with_portfolio": 0.0
+      },
+      "data_quality": "degraded",
+      "model_version": "baseline-v0.1",
+      "code_version": "dev",
+      "is_actionable": false
+    },
+    {
+      "asset": "ETH",
+      "horizon": "24h",
+      "timestamp": "2026-12-06T01:01:30.010731Z",
+      "data_timestamp": "2026-12-05T23:59:59.999000Z",
+      "signal": "NO_TRADE",
+      "probability_up": 0.3920581820550264,
+      "probability_down": 0.6079418179449736,
+      "probability_net_positive": 0.3605,
+      "expected_return_net": -0.009723,
+      "confidence": "low",
+      "rank_score": 0.0,
+      "rank_position": 2,
+      "reasons": [
+        "Datos no válidos o desactualizados"
+      ],
+      "invalidators": [
+        "1 outlier(s) detectado(s)"
+      ],
+      "costs": {
+        "estimated_slippage_bps": 4.0,
+        "commission_bps": 6.0,
+        "funding_impact": 0.0002
+      },
+      "risk": {
+        "suggested_size_pct": 0.0,
+        "max_drawdown_estimate": 0.0697,
+        "correlation_with_portfolio": 0.0
+      },
+      "data_quality": "degraded",
+      "model_version": "baseline-v0.1",
+      "code_version": "dev",
+      "is_actionable": false
+    }
+  ],
+  "model_version": "baseline-v0.1",
+  "code_version": "dev"
+}
