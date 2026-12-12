@@ -1,0 +1,80 @@
+{
+  "generated_at": "2026-12-12T11:06:58.109601Z",
+  "horizon": "24h",
+  "signals": [
+    {
+      "asset": "ETH",
+      "horizon": "24h",
+      "timestamp": "2026-12-12T11:06:58.109601Z",
+      "data_timestamp": "2026-12-11T23:59:59.999000Z",
+      "signal": "RISK_OFF",
+      "probability_up": 0.1453,
+      "probability_down": 0.8547,
+      "probability_net_positive": 0.1173,
+      "expected_return_net": -0.030029,
+      "confidence": "medium",
+      "rank_score": 0.0865,
+      "rank_position": 1,
+      "reasons": [
+        "Tendencia bajista (SMA rápida -10.89% bajo lenta)",
+        "Precio por debajo de la SMA lenta (-12.2%)"
+      ],
+      "invalidators": [
+        "Cierre por debajo de 1618.79 (2% bajo SMA lenta)",
+        "Volatilidad 20d por encima de 7.1%"
+      ],
+      "costs": {
+        "estimated_slippage_bps": 4.0,
+        "commission_bps": 6.0,
+        "funding_impact": 0.0002
+      },
+      "risk": {
+        "suggested_size_pct": 0.0,
+        "max_drawdown_estimate": 0.0785,
+        "correlation_with_portfolio": 0.0
+      },
+      "data_quality": "valid",
+      "model_version": "baseline-v0.1",
+      "code_version": "dev",
+      "is_actionable": false
+    },
+    {
+      "asset": "BTC",
+      "horizon": "24h",
+      "timestamp": "2026-12-12T11:06:58.109601Z",
+      "data_timestamp": "2026-12-11T23:59:59.999000Z",
+      "signal": "RISK_OFF",
+      "probability_up": 0.0799,
+      "probability_down": 0.9201,
+      "probability_net_positive": 0.0574,
+      "expected_return_net": -0.043157,
+      "confidence": "medium",
+      "rank_score": 0.0414,
+      "rank_position": 2,
+      "reasons": [
+        "Tendencia bajista (SMA rápida -15.80% bajo lenta)",
+        "Precio por debajo de la SMA lenta (-18.6%)"
+      ],
+      "invalidators": [
+        "Cierre por debajo de 56553.28 (2% bajo SMA lenta)",
+        "Volatilidad 20d por encima de 8.8%"
+      ],
+      "costs": {
+        "estimated_slippage_bps": 4.0,
+        "commission_bps": 6.0,
+        "funding_impact": 0.0002
+      },
+      "risk": {
+        "suggested_size_pct": 0.0,
+        "max_drawdown_estimate": 0.0975,
+        "correlation_with_portfolio": 0.0
+      },
+      "data_quality": "valid",
+      "model_version": "baseline-v0.1",
+      "code_version": "dev",
+      "is_actionable": false
+    }
+  ],
+  "model_version": "baseline-v0.1",
+  "code_version": "dev"
+}
