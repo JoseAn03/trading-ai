@@ -1,0 +1,84 @@
+{
+  "generated_at": "2026-12-31T02:43:17.123480Z",
+  "horizon": "24h",
+  "signals": [
+    {
+      "asset": "ETH",
+      "horizon": "24h",
+      "timestamp": "2026-12-31T02:43:17.123480Z",
+      "data_timestamp": "2026-12-30T23:59:59.999000Z",
+      "signal": "LONG_BIAS",
+      "probability_up": 0.5968,
+      "probability_down": 0.4032,
+      "probability_net_positive": 0.5585,
+      "expected_return_net": 0.00335,
+      "confidence": "high",
+      "rank_score": 0.5265,
+      "rank_position": 1,
+      "reasons": [
+        "Tendencia alcista (SMA rápida +3.68% sobre lenta)",
+        "Momentum 10d positivo (+3.5%)",
+        "Precio por encima de la SMA lenta (+6.2%)"
+      ],
+      "invalidators": [
+        "Cierre por debajo de 1472.42 (2% bajo SMA lenta)",
+        "Volatilidad 20d por encima de 5.2%",
+        "Gap de volumen > 15 min sin explicación"
+      ],
+      "costs": {
+        "estimated_slippage_bps": 4.0,
+        "commission_bps": 6.0,
+        "funding_impact": 0.0002
+      },
+      "risk": {
+        "suggested_size_pct": 0.25,
+        "max_drawdown_estimate": 0.0573,
+        "correlation_with_portfolio": 0.0
+      },
+      "data_quality": "valid",
+      "model_version": "baseline-v0.1",
+      "code_version": "dev",
+      "is_actionable": true
+    },
+    {
+      "asset": "BTC",
+      "horizon": "24h",
+      "timestamp": "2026-12-31T02:43:17.123480Z",
+      "data_timestamp": "2026-12-30T23:59:59.999000Z",
+      "signal": "NO_TRADE",
+      "probability_up": 0.5834,
+      "probability_down": 0.4166,
+      "probability_net_positive": 0.5424,
+      "expected_return_net": 0.002273,
+      "confidence": "high",
+      "rank_score": 0.5133,
+      "rank_position": 2,
+      "reasons": [
+        "Tendencia alcista (SMA rápida +0.76% sobre lenta)",
+        "Momentum 10d positivo (+7.7%)",
+        "Precio por encima de la SMA lenta (+3.9%)"
+      ],
+      "invalidators": [
+        "Cierre por debajo de 47169.89 (2% bajo SMA lenta)",
+        "Volatilidad 20d por encima de 5.0%",
+        "Gap de volumen > 15 min sin explicación"
+      ],
+      "costs": {
+        "estimated_slippage_bps": 4.0,
+        "commission_bps": 6.0,
+        "funding_impact": 0.0002
+      },
+      "risk": {
+        "suggested_size_pct": 0.0,
+        "max_drawdown_estimate": 0.0536,
+        "correlation_with_portfolio": 0.0
+      },
+      "data_quality": "valid",
+      "model_version": "baseline-v0.1",
+      "code_version": "dev",
+      "is_actionable": false
+    }
+  ],
+  "model_version": "baseline-v0.1",
+  "code_version": "dev"
+}
